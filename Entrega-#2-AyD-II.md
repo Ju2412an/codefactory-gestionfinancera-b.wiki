@@ -57,7 +57,33 @@ En este proyecto se seleccionó la arquitectura por capas debido a que era la es
 
 ### 6. Diagrama C4
 
+<img width="2430" height="1312" alt="1" src="https://github.com/user-attachments/assets/b7bbd3f4-430e-48dc-a6c7-6d5736d49e4b" />
 
+<img width="2455" height="491" alt="2" src="https://github.com/user-attachments/assets/35a57a61-c2de-44e2-a88b-90e86ccc05e1" />
+
+<img width="2420" height="848" alt="3" src="https://github.com/user-attachments/assets/e47ede93-f064-4708-bcf0-b8ff6ddd92bb" />
+
+<img width="2434" height="489" alt="4" src="https://github.com/user-attachments/assets/e6f9e0ad-8901-440d-b20c-ba2c469962d3" />
+
+<img width="1246" height="1880" alt="5" src="https://github.com/user-attachments/assets/37c00a9a-1cbd-407c-bf32-0b32cd5db4c0" />
+
+<img width="2350" height="472" alt="6" src="https://github.com/user-attachments/assets/97083fe4-10eb-4953-8882-dae527a96fa2" />
+
+<img width="2415" height="1421" alt="7" src="https://github.com/user-attachments/assets/ddd05242-6133-4c2c-8769-611a111787ad" />
+
+<img width="2350" height="940" alt="8" src="https://github.com/user-attachments/assets/87181edf-32d7-4d18-adbc-18449c854706" />
+
+<img width="2354" height="1377" alt="9" src="https://github.com/user-attachments/assets/599ab139-b3a7-4a08-80c6-19564468e068" />
+
+<img width="2350" height="940" alt="10" src="https://github.com/user-attachments/assets/8567ae8e-a44f-418d-abbf-afd5b99989a0" />
+
+<img width="2411" height="1557" alt="11" src="https://github.com/user-attachments/assets/b967dece-e90b-42c2-8f44-7ca6e06778e2" />
+
+<img width="2350" height="940" alt="12" src="https://github.com/user-attachments/assets/2b30018b-bd8d-471a-896e-c9bc0c5e5f60" />
+
+<img width="2351" height="1698" alt="13" src="https://github.com/user-attachments/assets/f6c56bf0-c2ce-4148-858f-cadd9bddc30c" />
+
+<img width="2350" height="940" alt="14" src="https://github.com/user-attachments/assets/442bd9fc-f8ad-4f05-aad3-0e2710409b94" />
 
 ### 7. Aplicación de principios SOLID
 
