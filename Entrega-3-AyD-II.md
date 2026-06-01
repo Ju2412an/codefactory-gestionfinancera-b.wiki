@@ -1,5 +1,11 @@
 # ENTREGA 1 CORREGIDA
 
+7. BPMN
+
+<img width="1220" height="758" alt="BPMN" src="https://github.com/user-attachments/assets/d44b878e-2191-4bc3-893f-b06f367bec9c" />
+
+Link del archivo: https://drive.google.com/drive/folders/1TBbnJCSs1ey0d6sUoBPU_AVle1Sbs9YD?usp=drive_link
+
 # ENTREGA 2 CORREGIDA
 
 ### 2. Selección de arquitectura
