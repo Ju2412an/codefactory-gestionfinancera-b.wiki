@@ -54,12 +54,15 @@ Link del archivo: https://drive.google.com/drive/folders/1TBbnJCSs1ey0d6sUoBPU_A
 
 # ENTREGA 2 CORREGIDA
 
-### 2. Selección de arquitectura
+### **2. Selección de arquitectura**
 
 En este proyecto se seleccionó la arquitectura por capas debido a que era la estructura con la que el equipo tenía mayor experiencia y conocimiento. Esto permitió desarrollar el sistema de una manera más organizada y sencilla. Además, esta arquitectura facilita la separación de responsabilidades entre cada componente del proyecto. La elección realizada se verá reflejada más adelante en el diagrama de componentes y en el diagrama de despliegue. De esta forma, se podrá evidenciar cómo interactúan las diferentes capas del sistema.
 
+### **3. Diagrama de despliegue y de componentes**
 
-### 5. Aplicación de principios SOLID
+<img width="1081" height="752" alt="Despliegue" src="https://github.com/user-attachments/assets/2ce4916b-7119-4680-b90e-f9c9cd2b4bb2" />
+
+### **5. Aplicación de principios SOLID**
 
 ## SRP: Single Responsibility Principle
 
