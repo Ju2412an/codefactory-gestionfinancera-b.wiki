@@ -2,6 +2,11 @@
 
 # ENTREGA 2 CORREGIDA
 
+### 2. Selección de arquitectura
+
+En este proyecto se seleccionó la arquitectura por capas debido a que era la estructura con la que el equipo tenía mayor experiencia y conocimiento. Esto permitió desarrollar el sistema de una manera más organizada y sencilla. Además, esta arquitectura facilita la separación de responsabilidades entre cada componente del proyecto. La elección realizada se verá reflejada más adelante en el diagrama de componentes y en el diagrama de despliegue. De esta forma, se podrá evidenciar cómo interactúan las diferentes capas del sistema.
+
+
 ### 5. Aplicación de principios SOLID
 
 ## SRP: Single Responsibility Principle
