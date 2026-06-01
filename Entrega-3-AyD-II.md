@@ -2,7 +2,7 @@
 
 # ENTREGA 2 CORREGIDA
 
-### 6. Aplicación de principios SOLID
+### 5. Aplicación de principios SOLID
 
 ## SRP: Single Responsibility Principle
 
