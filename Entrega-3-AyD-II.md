@@ -2,6 +2,65 @@
 
 # ENTREGA 2 CORREGIDA
 
+### 6. Aplicación de principios SOLID
+
+## SRP: Single Responsibility Principle
+
+<img width="1267" height="703" alt="SRP1" src="https://github.com/user-attachments/assets/91d5bafb-60cb-40f0-8236-77b88b4950eb" />
+
+El Controller cumple el principio de responsabilidad única porque su única función es manejar la comunicación HTTP entre el cliente y el sistema. Se encarga de recibir las peticiones, transformar el JSON en objetos DTO y delegar la lógica al servicio correspondiente. No contiene reglas de negocio ni accede directamente a la base de datos. Esto permite que cualquier cambio en la lógica interna no afecte al Controller. Gracias a esto, el código es más limpio, organizado y fácil de mantener.
+
+<img width="1259" height="838" alt="SRP2" src="https://github.com/user-attachments/assets/167bc2b4-a9ef-43ba-8866-d25a810902bb" />
+
+El Service cumple SRP porque es la única capa donde se concentra la lógica del negocio del sistema. Aquí se definen las reglas como validar el saldo, registrar ingresos o gastos y actualizar el presupuesto. No se encarga de recibir peticiones HTTP ni de mapear directamente la base de datos. Esto permite que toda la lógica esté centralizada y sea más fácil de modificar o escalar. Además, facilita las pruebas y evita duplicación de código en otras capas.
+
+<img width="1254" height="495" alt="SRP3" src="https://github.com/user-attachments/assets/b71ebb29-1646-4bdd-838c-6f69b900c903" />
+
+El Repository cumple con este principio porque su única responsabilidad es el acceso a los datos. Se encarga de interactuar con la base de datos mediante métodos como guardar, buscar o eliminar registros. No contiene lógica del negocio ni valida reglas del sistema. Esto permite separar completamente la persistencia de la lógica, haciendo el sistema más modular. También facilita cambiar la base de datos en el futuro sin afectar otras capas.
+
+<img width="1229" height="525" alt="SRP4" src="https://github.com/user-attachments/assets/f3066e6e-89c4-4d57-81e0-401a33b308ce" />
+
+El DTO cumple SRP porque su única función es transportar datos entre el cliente y el servidor. No contiene lógica de negocio, ni acceso a base de datos, ni validaciones complejas. Sirve como una estructura simple para recibir o enviar información. Esto evita exponer directamente las entidades y mejora la seguridad del sistema. Además, permite controlar exactamente qué datos se envían o reciben.
+
+## OCP: Open/Closed Principle
+
+<img width="1260" height="614" alt="OCP1" src="https://github.com/user-attachments/assets/35451a0f-c657-4ef9-b19a-07b0a02994d4" />
+
+<img width="1104" height="131" alt="OCP1 1" src="https://github.com/user-attachments/assets/a2dd1704-09b9-4140-9e04-738286398b0c" />
+
+<img width="1197" height="132" alt="OCP1 2" src="https://github.com/user-attachments/assets/b5633257-ef34-48ae-8537-c945d8d61250" />
+
+
+El principio de abierto/cerrado se aplica en las entidades mediante el uso de herencia. La clase base MovimientoEntity permite extender el sistema creando nuevas clases como IngresoEntity y GastoEntity sin modificar el código existente. Esto hace que el sistema esté abierto a extensiones pero cerrado a modificaciones. Por ejemplo, podrías agregar un nuevo tipo de movimiento sin tocar el Service. Esto reduce el riesgo de errores y mejora la escalabilidad del sistema.
+
+## LSP: Liskov Substitution Principle
+
+<img width="436" height="30" alt="LSP1 1" src="https://github.com/user-attachments/assets/1a118211-880d-4333-951f-489404bbfab3" />
+
+<img width="331" height="28" alt="LSP1 2" src="https://github.com/user-attachments/assets/9c9a53d7-06f3-4589-a4f8-9bd3349a72fc" />
+
+El principio de sustitución de Liskov se cumple porque las clases hijas como IngresoEntity y GastoEntity pueden ser utilizadas en lugar de su clase base MovimientoEntity sin alterar el comportamiento del sistema. Esto se evidencia cuando ambas se guardan usando el mismo repositorio. El sistema no necesita saber qué tipo específico es, ya que funcionan de manera compatible. Esto garantiza coherencia en la jerarquía de clases. Además, facilita la reutilización del código.
+
+## ISP: Interface Segregation Principle
+
+<img width="822" height="433" alt="ISP1" src="https://github.com/user-attachments/assets/e9c20d24-e020-4ec5-bb9a-7e2c592889cd" />
+
+El principio de segregación de interfaces se refleja en el diseño del DTO, ya que solo contiene los atributos estrictamente necesarios (valor y categoriaId). No se incluyen campos innecesarios que compliquen su uso. Esto permite que el DTO sea simple, claro y fácil de manejar. Evita que otras capas dependan de datos que no necesitan. En consecuencia, se mejora la mantenibilidad y se reduce el acoplamiento.
+
+<img width="1124" height="151" alt="ISP1 1" src="https://github.com/user-attachments/assets/ea65b491-33cd-432d-a7be-fa1693e16f5e" />
+
+<img width="1081" height="129" alt="ISP1 2" src="https://github.com/user-attachments/assets/ec5c6c39-3440-4bf5-978d-0098d84c1382" />
+
+<img width="884" height="132" alt="ISP1 3" src="https://github.com/user-attachments/assets/73c622c2-eef0-4af4-9762-0b33b3e7bc10" />
+
+También se aplica ISP en los repositorios, ya que cada uno está enfocado en una entidad específica, como movimientos, categorías o presupuesto. No existe una interfaz grande que maneje todo el sistema. Esto hace que cada repositorio sea más claro y fácil de usar. Además, evita que una clase tenga dependencias innecesarias. Este enfoque mejora la modularidad del sistema y facilita futuras modificaciones.
+
+## DIP: Dependency Inversion Principle
+
+<img width="681" height="253" alt="DIP1" src="https://github.com/user-attachments/assets/3141725c-c769-4c75-9d46-5ddb24625d69" />
+
+El principio de inversión de dependencias se cumple en el Service, ya que este depende de abstracciones (interfaces de repositorio) y no de implementaciones concretas. Spring se encarga de inyectar las dependencias automáticamente. Esto reduce el acoplamiento entre clases y permite cambiar la implementación sin afectar el resto del sistema. Además, facilita la realización de pruebas unitarias. Gracias a esto, el diseño es más flexible y mantenible.
+
 # DIAGRAMAS DE SECUENCIA
 
 # MÁQUINA DE ESTADOS
