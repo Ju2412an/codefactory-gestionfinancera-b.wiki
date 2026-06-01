@@ -1,5 +1,23 @@
 # ENTREGA 1 CORREGIDA
 
+## **1. Modelo Verbal**
+
+<img width="993" height="720" alt="ModeloVerbal" src="https://github.com/user-attachments/assets/f601063e-4fb6-4833-a479-7e2de8b61d28" />
+
+## **2. User Story Mapping**
+
+<img width="1450" height="721" alt="UserStoryMap" src="https://github.com/user-attachments/assets/ba760524-fccb-4198-be01-2e1c11819efd" />
+
+## **3. Historias de Usuario Corregidas**
+
+<img width="720" height="866" alt="HU" src="https://github.com/user-attachments/assets/d6340b5c-a4ba-40fd-bae0-71899cbb7eca" />
+
+<img width="720" height="843" alt="Hu2" src="https://github.com/user-attachments/assets/55e4864a-70cd-4150-9893-1337608df023" />
+
+
+### **Acceso al Devops**
+
+https://dev.azure.com/AyDSistemasCodeFactory2026-2/Pruebadeanalisis
 
 ### **4. Modelo de Dominio**
 
