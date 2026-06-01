@@ -1,5 +1,13 @@
 # ENTREGA 1 CORREGIDA
 
+
+### **4. Modelo de Dominio**
+
+<img width="816" height="653" alt="ModeloDom" src="https://github.com/user-attachments/assets/27c32957-aa30-4a93-aba0-9a23fc5a2760" />
+
+[ModeloDominio.drawio](https://github.com/user-attachments/files/28480045/ModeloDominio.drawio)
+
+
 ### **6. Prototipo**
 
 ![P1](https://github.com/user-attachments/assets/f861aabc-07c3-4761-a248-19f3baed691f)
