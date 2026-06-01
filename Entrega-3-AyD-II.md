@@ -25,6 +25,7 @@ https://dev.azure.com/AyDSistemasCodeFactory2026-2/Pruebadeanalisis
 
 [ModeloDominio.drawio](https://github.com/user-attachments/files/28480045/ModeloDominio.drawio)
 
+### **5. Diagrama de clases**
 
 ### **6. Prototipo**
 
