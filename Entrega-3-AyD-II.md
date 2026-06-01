@@ -142,3 +142,19 @@ El principio de inversión de dependencias se cumple en el Service, ya que este 
 # CASOS DE PRUEBA
 
 # APLICACIÓN DEL PATRON DE DISEÑO
+
+_**GRASP - CONTROLLER**_
+
+_**GRASP - PURE FABRICATION**_
+
+_**GRASP - INFORMATION EXPERT**_
+
+_**GRASP - HIGH COHESION**_
+
+_**GRASP - LOW COUPLING**_
+
+_**GRASP - CREATOR**_
+
+_**GRASP - PROTECTED VARIATIONS**_
+
+_**GRASP - INDIRECTION**_
