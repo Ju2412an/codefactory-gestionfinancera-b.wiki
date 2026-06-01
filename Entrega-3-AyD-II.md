@@ -78,7 +78,7 @@ En este proyecto se seleccionó la arquitectura por capas debido a que era la es
 
 ### **5. Aplicación de principios SOLID**
 
-## SRP: Single Responsibility Principle
+### SRP: Single Responsibility Principle
 
 <img width="1267" height="703" alt="SRP1" src="https://github.com/user-attachments/assets/91d5bafb-60cb-40f0-8236-77b88b4950eb" />
 
@@ -96,7 +96,7 @@ El Repository cumple con este principio porque su única responsabilidad es el a
 
 El DTO cumple SRP porque su única función es transportar datos entre el cliente y el servidor. No contiene lógica de negocio, ni acceso a base de datos, ni validaciones complejas. Sirve como una estructura simple para recibir o enviar información. Esto evita exponer directamente las entidades y mejora la seguridad del sistema. Además, permite controlar exactamente qué datos se envían o reciben.
 
-## OCP: Open/Closed Principle
+### OCP: Open/Closed Principle
 
 <img width="1260" height="614" alt="OCP1" src="https://github.com/user-attachments/assets/35451a0f-c657-4ef9-b19a-07b0a02994d4" />
 
@@ -107,7 +107,7 @@ El DTO cumple SRP porque su única función es transportar datos entre el client
 
 El principio de abierto/cerrado se aplica en las entidades mediante el uso de herencia. La clase base MovimientoEntity permite extender el sistema creando nuevas clases como IngresoEntity y GastoEntity sin modificar el código existente. Esto hace que el sistema esté abierto a extensiones pero cerrado a modificaciones. Por ejemplo, podrías agregar un nuevo tipo de movimiento sin tocar el Service. Esto reduce el riesgo de errores y mejora la escalabilidad del sistema.
 
-## LSP: Liskov Substitution Principle
+### LSP: Liskov Substitution Principle
 
 <img width="436" height="30" alt="LSP1 1" src="https://github.com/user-attachments/assets/1a118211-880d-4333-951f-489404bbfab3" />
 
@@ -115,7 +115,7 @@ El principio de abierto/cerrado se aplica en las entidades mediante el uso de he
 
 El principio de sustitución de Liskov se cumple porque las clases hijas como IngresoEntity y GastoEntity pueden ser utilizadas en lugar de su clase base MovimientoEntity sin alterar el comportamiento del sistema. Esto se evidencia cuando ambas se guardan usando el mismo repositorio. El sistema no necesita saber qué tipo específico es, ya que funcionan de manera compatible. Esto garantiza coherencia en la jerarquía de clases. Además, facilita la reutilización del código.
 
-## ISP: Interface Segregation Principle
+### ISP: Interface Segregation Principle
 
 <img width="822" height="433" alt="ISP1" src="https://github.com/user-attachments/assets/e9c20d24-e020-4ec5-bb9a-7e2c592889cd" />
 
@@ -129,7 +129,7 @@ El principio de segregación de interfaces se refleja en el diseño del DTO, ya 
 
 También se aplica ISP en los repositorios, ya que cada uno está enfocado en una entidad específica, como movimientos, categorías o presupuesto. No existe una interfaz grande que maneje todo el sistema. Esto hace que cada repositorio sea más claro y fácil de usar. Además, evita que una clase tenga dependencias innecesarias. Este enfoque mejora la modularidad del sistema y facilita futuras modificaciones.
 
-## DIP: Dependency Inversion Principle
+### DIP: Dependency Inversion Principle
 
 <img width="681" height="253" alt="DIP1" src="https://github.com/user-attachments/assets/3141725c-c769-4c75-9d46-5ddb24625d69" />
 
