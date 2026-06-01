@@ -56,15 +56,15 @@ Link del archivo: https://drive.google.com/drive/folders/1TBbnJCSs1ey0d6sUoBPU_A
 
 ### **1. Diagramas de actividades**
 
-## Diagrama de actividades - HU-03 Registrar ingresos
+### Diagrama de actividades - HU-03 Registrar ingresos
 
 <img width="1600" height="720" alt="DiagramaActividades HU03" src="https://github.com/user-attachments/assets/32d634c1-7049-4121-a535-d72c9deab7bd" />
 
-## Diagrama de actividades - HU-04 Registrar gastos
+### Diagrama de actividades - HU-04 Registrar gastos
 
 <img width="1600" height="720" alt="DiagramaActividades HU04" src="https://github.com/user-attachments/assets/80b4401b-fed4-44e6-88a3-0e0bcdf5cc2d" />
 
-## Diagrama de actividades HU-05 Crear categoría
+### Diagrama de actividades HU-05 Crear categoría
 
 <img width="1600" height="720" alt="DiagramaActividades HU05" src="https://github.com/user-attachments/assets/575cc30e-a4c4-435a-b1e6-66aa33eb5233" />
 
