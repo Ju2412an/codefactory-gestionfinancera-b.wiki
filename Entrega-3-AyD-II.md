@@ -46,7 +46,7 @@ https://dev.azure.com/AyDSistemasCodeFactory2026-2/Pruebadeanalisis
 ![P15](https://github.com/user-attachments/assets/d19f3ca3-3203-4e9f-9c80-c767e969cd27)
 ![P16](https://github.com/user-attachments/assets/ef9b93e5-b27b-4306-aa93-1496912b40cd)
 
-## **7. BPMN**
+### **7. BPMN**
 
 <img width="1220" height="758" alt="BPMN" src="https://github.com/user-attachments/assets/d44b878e-2191-4bc3-893f-b06f367bec9c" />
 
