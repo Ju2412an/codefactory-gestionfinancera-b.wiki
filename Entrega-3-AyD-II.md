@@ -96,7 +96,7 @@ El Repository cumple con este principio porque su única responsabilidad es el a
 
 El DTO cumple SRP porque su única función es transportar datos entre el cliente y el servidor. No contiene lógica de negocio, ni acceso a base de datos, ni validaciones complejas. Sirve como una estructura simple para recibir o enviar información. Esto evita exponer directamente las entidades y mejora la seguridad del sistema. Además, permite controlar exactamente qué datos se envían o reciben.
 
-** OCP: Open/Closed Principle**
+**OCP: Open/Closed Principle**
 
 <img width="1260" height="614" alt="OCP1" src="https://github.com/user-attachments/assets/35451a0f-c657-4ef9-b19a-07b0a02994d4" />
 
