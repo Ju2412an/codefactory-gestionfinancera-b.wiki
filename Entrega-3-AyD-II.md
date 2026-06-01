@@ -145,16 +145,139 @@ El principio de inversión de dependencias se cumple en el Service, ya que este 
 
 _**GRASP - CONTROLLER**_
 
+<img width="456" height="126" alt="Control1" src="https://github.com/user-attachments/assets/930b4f37-319f-4209-b0a1-924160a3484c" />
+
+GestionGastosController recibe la petición HTTP y delega el trabajo al servicio.
+
+No calcula balances.
+
+No consulta la base de datos.
+
+Actúa como controlador del caso de uso.
+
+<img width="922" height="136" alt="Control2" src="https://github.com/user-attachments/assets/0ed4dddf-4d02-4892-b125-b8a1de58d66e" />
+
+El controlador:
+
+•	recibe request HTTP 
+
+•	extrae datos 
+
+•	llama servicio 
+
+No valida contraseña directamente.
+
+No consulta repositorio.
+
+Entonces la responsabilidad esta correctamente centralizada.
+
 _**GRASP - PURE FABRICATION**_
+
+<img width="458" height="119" alt="PureFabr1" src="https://github.com/user-attachments/assets/b69f6711-523a-4974-8cd5-7a4626e7013e" />
+
+La generación de recomendaciones financieras pertenece al service layer.
+
+No se mete dentro de entidades como Usuario o Presupuesto.
+
+Se crea un servicio artificial dedicado a lógica de negocio.
+
+Eso reduce la complejidad del dominio.
 
 _**GRASP - INFORMATION EXPERT**_
 
+<img width="266" height="64" alt="InformExp1" src="https://github.com/user-attachments/assets/018e2798-6a5d-4f2d-891a-2303fbfd74df" />
+
+El DTO contiene exactamente la información necesaria del balance.
+
+El objeto experto sobre “qué representa un balance mensual” es:
+
+•	ingresos 
+
+•	gastos 
+
+•	saldo 
+
+Agrupa datos de manera coherente.
+
 _**GRASP - HIGH COHESION**_
+
+<img width="511" height="185" alt="High1" src="https://github.com/user-attachments/assets/61bcf161-c3c7-4da6-beb7-b434e418a3f4" />
+
+CategoriaController maneja únicamente operaciones de categorías.
+
+No autentica usuarios.
+
+No calcula balances.
+
+No registra gastos.
+
+La responsabilidad es única y enfocada.
+
+<img width="351" height="51" alt="High2" src="https://github.com/user-attachments/assets/b72de69c-8896-4c07-ad6e-25ab329e6748" />
+
+El DTO encapsula una única responsabilidad:
+
+transportar recomendaciones financieras.
+
+No mezcla:
+
+•	usuarios 
+
+•	presupuestos 
+
+•	autenticación 
+
+El objeto es pequeño y enfocado.
 
 _**GRASP - LOW COUPLING**_
 
+<img width="563" height="110" alt="Low1" src="https://github.com/user-attachments/assets/8e901b9c-1c6c-4a50-aaef-4fbbc4d53d08" />
+
+Uso de inyección de dependencias.
+
+El controlador depende de una abstracción/servicio.
+
+No instancia: new GestionGastosService()
+
+Reduce acoplamiento.
+
+Facilita las pruebas y el mantenimiento.
+
 _**GRASP - CREATOR**_
+
+<img width="483" height="104" alt="Creator1" src="https://github.com/user-attachments/assets/1a5f10bd-9f80-4212-bdbd-278e2354b528" />
+
+La responsabilidad de crear usuarios se delega a: UsuarioService.crearUsuario()
+
+El servicio posee los datos necesarios para construir correctamente el objeto usuario.
+
+Cumple patrón Creator.
 
 _**GRASP - PROTECTED VARIATIONS**_
 
+<img width="620" height="121" alt="Variations1" src="https://github.com/user-attachments/assets/d8bf8070-63ca-4533-ad85-e4ab2525f9d8" />
+
+El sistema protege cambios externos usando un wrapper uniforme de respuesta.
+
+Todos los endpoints usan: ApiResponseDTO<T>
+
+Si mañana cambia el formato JSON solo cambia la implementación interna, no todos los clientes.
+
 _**GRASP - INDIRECTION**_
+
+<img width="450" height="68" alt="Indirection1" src="https://github.com/user-attachments/assets/94f4f84a-8554-4c0a-8aa0-34589232245d" />
+
+Existe un intermediario:
+
+HTTP Request
+
+->  Controller
+
+->  Service
+
+->  Repositorio
+
+El controller no habla directamente con la BD.
+
+Hay una capa intermedia.
+
