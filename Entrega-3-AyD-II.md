@@ -1,6 +1,25 @@
 # ENTREGA 1 CORREGIDA
 
-7. BPMN
+### **6. Prototipo**
+
+![P1](https://github.com/user-attachments/assets/f861aabc-07c3-4761-a248-19f3baed691f)
+![P2](https://github.com/user-attachments/assets/0e6f0571-09a4-402e-8f18-736e9beb0444)
+![P3](https://github.com/user-attachments/assets/ae61ea67-3479-4d97-accd-45a6aec44735)
+![P4](https://github.com/user-attachments/assets/93b1ca3b-ff72-4392-8cf3-c99b7369e989)
+![P5](https://github.com/user-attachments/assets/35d0a16a-b039-43e9-803f-47fd091f85de)
+![P6](https://github.com/user-attachments/assets/52b45235-b5dc-4c89-9f46-64f77c33ba4b)
+![P7](https://github.com/user-attachments/assets/7798bc50-a861-4b03-add0-c9aec001ce27)
+![P8](https://github.com/user-attachments/assets/678c2c04-ae7d-4b3c-b22a-273b4a0ea373)
+![P9](https://github.com/user-attachments/assets/11c5448e-9d47-44e2-b4a2-b1658166b029)
+![P10](https://github.com/user-attachments/assets/650eab95-9764-4555-a2ef-8ad082377179)
+![P11](https://github.com/user-attachments/assets/6fd038fe-6c1a-4519-8b9a-8ccf771a790f)
+![P12](https://github.com/user-attachments/assets/6da659ab-53e7-4beb-8ea3-c368457430ed)
+![P13](https://github.com/user-attachments/assets/6394eeb5-4199-4c71-8872-196142a9b603)
+![P14](https://github.com/user-attachments/assets/1870ec3a-d566-42ce-a9b6-89961b37deff)
+![P15](https://github.com/user-attachments/assets/d19f3ca3-3203-4e9f-9c80-c767e969cd27)
+![P16](https://github.com/user-attachments/assets/ef9b93e5-b27b-4306-aa93-1496912b40cd)
+
+## **7. BPMN**
 
 <img width="1220" height="758" alt="BPMN" src="https://github.com/user-attachments/assets/d44b878e-2191-4bc3-893f-b06f367bec9c" />
 
