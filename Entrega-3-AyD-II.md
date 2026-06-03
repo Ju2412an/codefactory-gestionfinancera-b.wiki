@@ -81,6 +81,12 @@ En este proyecto se seleccionó la arquitectura por capas debido a que era la es
 
 <img width="1081" height="752" alt="Despliegue" src="https://github.com/user-attachments/assets/2ce4916b-7119-4680-b90e-f9c9cd2b4bb2" />
 
+### **4. Diagrama C4**
+
+
+
+
+
 ### **5. Aplicación de principios SOLID**
 
 **SRP: Single Responsibility Principle**
