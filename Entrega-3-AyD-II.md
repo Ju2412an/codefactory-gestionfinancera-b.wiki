@@ -27,6 +27,11 @@ https://dev.azure.com/AyDSistemasCodeFactory2026-2/Pruebadeanalisis
 
 ### **5. Diagrama de clases**
 
+![DIa1](https://github.com/user-attachments/assets/9812a95b-aa08-4d50-b572-5b046e172b4d)
+![Dia2](https://github.com/user-attachments/assets/966f9ece-b3d1-48bd-870e-8b147e7acbce)
+
+[FinanzApp_DiagramaClases.drawio](https://github.com/user-attachments/files/26555031/FinanzApp_DiagramaClases.drawio)
+
 ### **6. Prototipo**
 
 ![P1](https://github.com/user-attachments/assets/f861aabc-07c3-4761-a248-19f3baed691f)
