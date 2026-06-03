@@ -170,6 +170,36 @@ El principio de inversión de dependencias se cumple en el Service, ya que este 
 
 # CASOS DE PRUEBA
 
+_**HU 06**_
+
+<img width="906" height="553" alt="HU06" src="https://github.com/user-attachments/assets/92de9f8a-d4a8-42e6-aa63-39f2fa3973a9" />
+
+[Prueba](https://youtu.be/9M2EUtkloOM)
+
+_**HU 07**_
+
+<img width="904" height="664" alt="HU07" src="https://github.com/user-attachments/assets/98bd9c1e-9b5e-459e-9f69-ac046e4fc88c" />
+
+[Prueba](https://youtu.be/wBsEk_3uwkc)
+
+_**HU 08**_
+
+<img width="907" height="431" alt="HU08" src="https://github.com/user-attachments/assets/517b1653-3dba-41e2-ac8a-84ea858ee5a5" />
+
+[Prueba](https://youtu.be/p3VxcBTPTgs)
+
+_**HU 09**_
+
+<img width="907" height="460" alt="HU09" src="https://github.com/user-attachments/assets/3274da88-427c-4380-813b-160418e70b97" />
+
+[Prueba](https://youtu.be/9qnySVZH7DE)
+
+_**HU 10**_
+
+<img width="906" height="289" alt="HU10}" src="https://github.com/user-attachments/assets/3774ff87-c3e6-4706-8eba-8ba81325e994" />
+
+[Prueba](https://youtu.be/kw5YqDpHT4E)
+
 # APLICACIÓN DEL PATRON DE DISEÑO
 
 _**GRASP - CONTROLLER**_
