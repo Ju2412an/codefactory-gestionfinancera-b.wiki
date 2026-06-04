@@ -83,9 +83,7 @@ En este proyecto se seleccionó la arquitectura por capas debido a que era la es
 
 ### **4. Diagrama C4**
 
-
-
-
+[C4.pdf](https://github.com/user-attachments/files/28581366/C4.pdf)
 
 ### **5. Aplicación de principios SOLID**
 
