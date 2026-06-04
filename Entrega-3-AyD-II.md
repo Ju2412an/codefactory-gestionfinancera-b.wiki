@@ -160,7 +160,9 @@ El principio de inversión de dependencias se cumple en el Service, ya que este 
 
 **Diagrama HU 08**
 
+<img width="1022" height="564" alt="Hu08" src="https://github.com/user-attachments/assets/5872ba89-e176-4d05-a43b-4e26064db15e" />
 
+[HU08](https://lucid.app/lucidchart/2d0900fa-977c-4be2-9298-7cb4d6bca663/edit?invitationId=inv_487aaa9e-af53-43e2-9edb-e2080a4e43e5&page=bUt3NW2h7f3m#)
 
 **Diagrama HU 09**
 
