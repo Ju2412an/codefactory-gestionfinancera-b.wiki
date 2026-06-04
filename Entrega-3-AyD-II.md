@@ -158,7 +158,15 @@ El principio de inversión de dependencias se cumple en el Service, ya que este 
 
 **Diagrama HU 09**
 
+<img width="1396" height="727" alt="Hu09" src="https://github.com/user-attachments/assets/6f8a22bb-d051-4f2a-9514-1bb0b310618f" />
+
+[HU09](https://lucid.app/lucidchart/2d0900fa-977c-4be2-9298-7cb4d6bca663/edit?invitationId=inv_487aaa9e-af53-43e2-9edb-e2080a4e43e5&page=Zzu3vgcPIcBy#)
+
 **Diagrama HU 10**
+
+<img width="1074" height="747" alt="Hu10" src="https://github.com/user-attachments/assets/d3ba1a33-71c9-4c33-bca4-f6e5fc689929" />
+
+[HU10](https://lucid.app/lucidchart/2d0900fa-977c-4be2-9298-7cb4d6bca663/edit?invitationId=inv_487aaa9e-af53-43e2-9edb-e2080a4e43e5&page=-tu3cO_3bM-b#)
 
 # MÁQUINA DE ESTADOS
 
